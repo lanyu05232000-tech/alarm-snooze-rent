@@ -1,0 +1,7 @@
+{
+  "name": "alarm-snooze-rent",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "main.ts",
+  "license": "MIT"
+}
